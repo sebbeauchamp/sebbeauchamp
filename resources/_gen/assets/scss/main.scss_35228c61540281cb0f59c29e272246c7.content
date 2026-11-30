@@ -9892,7 +9892,7 @@ a.btn {
     align-items: center;
     justify-content: space-between;
     width: 100%;
-    max-width: 661px;
+    max-width: 480px;
     min-height: 56px;
     margin-inline: auto;
     padding: 11px 12px 11px 15px;
@@ -9903,18 +9903,14 @@ a.btn {
     -webkit-backdrop-filter: blur(12px);
     backdrop-filter: blur(12px); }
     @media (max-width: 991.98px) {
-      .site-header__inner {
-        min-height: 60px;
-        padding: 13px 15px; }
-        .site-header__inner:has(.navbar-toggler[aria-expanded="true"]) {
-          padding: 13px 15px 7px;
-          max-height: calc(100dvh - 32px);
-          overflow-y: auto;
-          overscroll-behavior: contain;
-          -webkit-backdrop-filter: blur(24px);
-          backdrop-filter: blur(24px); }
-        .site-header__inner .navbar-collapse {
-          flex-basis: 100%; } }
+      .site-header__inner:has(.navbar-toggler[aria-expanded="true"]) {
+        max-height: calc(100dvh - 32px);
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        -webkit-backdrop-filter: blur(24px);
+        backdrop-filter: blur(24px); }
+      .site-header__inner .navbar-collapse {
+        flex-basis: 100%; } }
 .nav-brand {
   display: flex;
   align-items: center;
@@ -10038,7 +10034,7 @@ a.btn {
   flex-direction: column;
   align-items: flex-start;
   gap: 16px;
-  margin-inline: -8px;
+  margin-bottom: 2px;
   padding: 24px 16px;
   border-radius: 20px;
   background-color: #0f0e0b; }

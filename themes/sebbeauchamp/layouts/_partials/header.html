@@ -1,9 +1,7 @@
 <div class="site-header">
 
-  {{- /* Desktop: availability pill, left of the floating bar — Figma 1489:460 */}}
-  <div class="site-header__side site-header__side--start d-none d-lg-flex">
-    {{- partial "status-pill.html" (dict "variant" "light") }}
-  </div>
+  {{- /* Desktop: empty left column — keeps the floating bar centered in the grid */}}
+  <div class="site-header__side site-header__side--start d-none d-lg-flex" aria-hidden="true"></div>
 
   <nav class="navbar navbar-expand-lg " aria-label="Main navigation">
     <div class="site-header__inner">

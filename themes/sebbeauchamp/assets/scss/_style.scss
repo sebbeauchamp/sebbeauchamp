@@ -139,7 +139,7 @@ $nav-pill-border: #78766d;
     align-items: center;
     justify-content: space-between;
     width: 100%;
-    max-width: 661px;
+    max-width: 480px;
     min-height: 56px;
     margin-inline: auto;
     padding: 11px 12px 11px 15px; // 12/16 minus the 1px border
@@ -152,11 +152,11 @@ $nav-pill-border: #78766d;
 
     // Mobile — Figma 1489:469 (closed, 343×60) / 1489:470 (open panel, 343×486)
     @media (max-width: 991.98px) {
-      min-height: 60px;
-      padding: 13px 15px; // pills 14px / logo + Menu 16px from edge, minus 1px border
+      // min-height: 60px;
+      // padding: 13px 15px; // pills 14px / logo + Menu 16px from edge, minus 1px border
 
       &:has(.navbar-toggler[aria-expanded="true"]) {
-        padding: 13px 15px 7px; // same top row as closed, card 8px from bottom
+        // padding: 13px 15px 7px; // same top row as closed, card 8px from bottom
         // Keep the panel within the viewport on short screens
         max-height: calc(100dvh - 32px);
         overflow-y: auto;
@@ -343,7 +343,8 @@ $nav-pill-border: #78766d;
   flex-direction: column;
   align-items: flex-start;
   gap: 16px;
-  margin-inline: -8px; // card is inset 8px from the panel edge (15px padding + 1px border)
+  margin-bottom: 2px;
+  // margin-inline: -8px; // card is inset 8px from the panel edge (15px padding + 1px border)
   padding: 24px 16px;
   border-radius: 20px;
   background-color: $nav-ink;
