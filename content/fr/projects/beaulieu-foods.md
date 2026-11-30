@@ -35,6 +35,3 @@ tools :
 - Wordpress
 
 ---
-
-
-L’objectif était de mieux présenter l’entreprise pour créer des contacts avec de nouveaux partenaires et clients.
