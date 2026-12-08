@@ -37,6 +37,20 @@
       <description></description>
     </item>
     <item>
+      <title>Tous Ergo</title>
+      <link>http://localhost:1313/projects/tous-ergo/</link>
+      <pubDate>Wed, 11 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/tous-ergo/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sauces Bo-Coq</title>
+      <link>http://localhost:1313/projects/bo-coq/</link>
+      <pubDate>Tue, 11 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/bo-coq/</guid>
+      <description></description>
+    </item>
+    <item>
       <title>Info</title>
       <link>http://localhost:1313/info/</link>
       <pubDate>Thu, 27 Jun 2024 23:14:15 +0800</pubDate>
