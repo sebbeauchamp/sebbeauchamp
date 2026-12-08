@@ -6,7 +6,7 @@ imagepreview : 'beaulieu-preview.jpg'
 
 industry : 'Alimentation B2B'
 
-preview_description : Rafraîchir l'image de l'entreprise suite au rachat par de nouveaux associés.
+preview_description : Rafraîchir l'image de l'entreprise suite à une acquisition par de nouveaux associés.
 
 project_images :
 - 'beaulieu/beaulieu-logo-badge.jpg'

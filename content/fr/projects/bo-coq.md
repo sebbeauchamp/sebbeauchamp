@@ -4,7 +4,7 @@ date: '2025-03-11'
 title: 'Sauces Bo-Coq'
 imagepreview : 'bo-coq-preview.jpg'
 
-preview_description : Redonner l'ambiance gourmande et nostalgique à une marque de sauce des années 60 du Québec.
+preview_description : Redonner l'ambiance gourmande et nostalgique à une marque de sauces des années 60 du Québec.
 
 
 project_images :

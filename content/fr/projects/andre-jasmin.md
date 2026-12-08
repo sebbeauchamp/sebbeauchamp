@@ -4,9 +4,9 @@ date: '2026-03-11'
 title: 'André Jasmin'
 imagepreview : 'andrejasmin-preview.jpg'
 
-industry : 'Art'
+industry : 'Art et culture'
 
-preview_description : Présenter landrejasmin’andrejasminionniers de l’art abstrait au Québec.
+preview_description : Pionnier de l’art abstrait et figure incontournable de la modernité artistique au Québec.
 
 project_images :
 - 'andrejasmin/andrejasmin-accueil-desktop.jpg'

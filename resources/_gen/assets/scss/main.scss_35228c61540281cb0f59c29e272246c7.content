@@ -10271,7 +10271,7 @@ a.btn {
 .project-gallery {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
-  gap: 2vw;
+  gap: 3.25vw;
   margin: 6vw 0; }
   .project-gallery__item {
     grid-column: span 12;

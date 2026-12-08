@@ -4,7 +4,7 @@ date: '2026-03-11'
 title: 'Distillerie de Montréal'
 imagepreview : 'distillerie-de-montreal-preview.jpg'
 
-preview_description : Un site vitrine pour développer localement et à l’international la distillerie installée en plein cœur de Montréal.
+preview_description : Un site vitrine pour développer localement et à l’international la distillerie installée en plein cœur de la ville.
 
 
 project_images :

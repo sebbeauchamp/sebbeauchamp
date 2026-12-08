@@ -16,7 +16,7 @@ preview_description : L'autonomie est précieuse, faisons notre possible pour la
 
 industry : 'Matériel médical'
 
-intro : Plateforme e-commerce de matériel médical et solutions ergonomiques pour particuliers et professionnels, elle est portée par une image de marque ludique axée sur l'accessibilité. Vu l'ampleur du catalogue, la fiche produit se module selon la complexité ou le type d'achat.
+intro : Plateforme ecommerce de matériel médical et solutions ergonomiques pour particuliers et professionnels, elle est portée par une image de marque ludique axée sur l'accessibilité. Vu l'ampleur du catalogue, la fiche produit se module selon la complexité ou le type d'achat.
 
 
 link : 'https://tousergo.com'

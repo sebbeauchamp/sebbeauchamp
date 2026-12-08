@@ -15,7 +15,7 @@ preview_description : Une marque française au regard libre, qui aime créer aux
 
 industry : 'Mode durable'
 
-intro : Pour mieux raconter son ADN, sa mission et son esthétique, voici la nouvelle plateforme e-commerce. Ce nouveau site transpire plus de maturité, à l'image de celle acquise par la marque avec les années. Il est sobre et sympathique, pour mieux laisser respirer les produits, qui évoluent et se réinventent à chaque collection.
+intro : Pour mieux raconter son ADN et sa mission, la marque s'est dotée d'une nouvelle plateforme ecommerce. Le site gagne en maturité, à l'image de celle acquise avec les années. Sobre et sympathique, il laisse respirer les produits, qui évoluent à chaque collection.
 
 link : 'https://olow.fr'
 
